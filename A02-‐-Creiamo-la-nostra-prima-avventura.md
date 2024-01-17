@@ -26,10 +26,6 @@ class AwesomeEngine extends IFEngine{
 }
 ```
 
-
-
-Successivamente dovrete modificare l'attributo `src` in modo da far caricare correttamente l'engine e l'avventura, ricordandovi di aggiungere **prima** i due nuovi files: 
-
 Quindi avremo una struttura del genere:
 ```
 MIOGIOCO
@@ -42,7 +38,9 @@ MIOGIOCO
 ├── AwesomeThesaurus.js
 └── index.html
 ```
-Il file index.html dovrà essere così modificato:
+
+Successivamente dovrete modificare l'attributo `src` in modo da far caricare correttamente l'engine e l'avventura, ricordandovi di aggiungere **prima** i due nuovi files. Il file index.html dovrà quindi essere così modificato:
+
 ```javascript
 ...
 <script src="IFEngine/js/it-it.i18n.js"></script>
