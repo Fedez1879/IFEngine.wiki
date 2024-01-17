@@ -9,4 +9,4 @@ Se vuoi sapere come definirle per non far crashare l'engine clicca [qui](B01-‐
 
 La wiki sarà una guida pratica su come creare una mini quest, approfondendo così a poco a poco tutti gli aspetti fondamentali dell'Engine.
 
-Partiamo con uno sguardo di insiee!
+Partiamo con uno [sguardo di insieme](A01-‐-Struttura-dei-files)!
