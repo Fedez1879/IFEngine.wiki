@@ -1,3 +1,5 @@
+# Struttura dei files
+
 La cartella che contiene il cuore dell'Engine è `IFEngine`. Quando scrivete il vostro gioco la potete mettere dove vi pare. l'importante è che i riferimenti a tale cartella siano corretti, altrimenti il gioco non parte.
 
 Nella cartella root del progetto github c'è una cartella `tpl` con 2 files:
@@ -18,5 +20,11 @@ Il mio consiglio è:
 
 Se avete un editor di codice potete aprirci la cartella `MIOGIOCO` e sarete enormemente facilitati, altrimenti potete sempre editare i files uno alla volta (per carità!) con un qualsiasi editor di testo.
 
+## il file index.html
 
+Questo files dovrebbe rimanere così com'è, a parte l'elenco degli '<script>` che possono variare di gioco in gioco.
+
+Soffermiamoci proprio sulla sezione degli `<script>`.
+
+Se avete seguito il mio consiglio, la prima coosa che dovrete fare è modificare l'attributo `src` di ognuno di loro in modo da far caricare correttamente l'engine. 
 
