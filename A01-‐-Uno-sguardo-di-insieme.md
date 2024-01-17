@@ -1,1 +1,0 @@
-# Uno sguardo di insieme
