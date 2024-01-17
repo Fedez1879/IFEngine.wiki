@@ -2,7 +2,7 @@ La cartella che contiene il cuore dell'Engine è `IFEngine`. Quando scrivete il 
 
 Nella cartella IFEngine c'è una cartella `/tpl` con 2 files:
 
-- Avventura.js
+- Adventure.js
 - index.html
 
 `index.html` è il file principale, è quello che carica tutto e avvia il nostro gioco.
