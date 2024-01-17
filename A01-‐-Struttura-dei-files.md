@@ -34,9 +34,9 @@ MIOGIOCO
 ├── IFEngine
 │   ├── js
 │   ├── css
-│   ├── licenza.txt
+│   └── licenza.txt
 ├── index.html
-├── MIOGIOCO.js
+└── MIOGIOCO.js
 ```
 Il file index.html dovrà essere così modificato:
 ```javascript
@@ -89,3 +89,4 @@ Di conseguenza nel file `index.html` dopo gli script che caricano l'IFEngine, me
 > [!NOTE]
 > L'ordine dei file che vengono caricati *è importante!* Il file contenente i dati (`MIOGIOCO.js`) deve essere sempre l'ultimo ad essere caricato. In generale se una classe si riferisce a componenti di altre classi, queste devono essere caricate prima di essa.
 
+Incominciamo a spippolare!
