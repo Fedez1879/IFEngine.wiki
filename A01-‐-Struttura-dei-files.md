@@ -1,6 +1,6 @@
 # Struttura dei files
 
-Ogni file è modificabile! Il mio consiglio però è di lasciar stare i files contenuti dentro `IFEngine` ed eventualmente estendere le sue classi per personalizzare sia il look and feel (aggiungendo/modificando le regole del css di base) o il suo 
+Ogni file è modificabile! Il mio consiglio però è di lasciar stare i files contenuti dentro `IFEngine` ed eventualmente personalizzare sia il *look&feel* (aggiungendo/modificando le regole dal css di base) o il suo comportamento estendendo le sue classi Javascript.
 
 La cartella che contiene il cuore dell'Engine è `IFEngine`. Quando scrivete il vostro gioco la potete mettere dove vi pare. l'importante è che i riferimenti a tale cartella siano corretti, altrimenti il gioco non parte.
 
