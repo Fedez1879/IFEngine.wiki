@@ -30,8 +30,11 @@ Se avete seguito il mio consiglio, la prima coosa che dovrete fare è modificare
 
 Quindi se abbiamo una struttura del genere:
 ```
-MIOGIOCO/
----IFEngine
----index.html
----Adventure.js
+MIOGIOCO
+├── IFEngine
+│   ├── js
+│   ├── css
+│   ...
+├── index.html
+├── Adventure.js
 ```
