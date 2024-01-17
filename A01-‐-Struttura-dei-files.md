@@ -20,13 +20,14 @@ In questa cartella è presente il file style.css. E' possibile riscrivere tutte 
 
 ## la cartella `IFEngine/js`
 
-In questa cartella è presente il core dell'engine. tralasciando la libreria Tone.js e l'helpre `Sound.js`, gli altri sono liberamente estendibili. Potrete modificare a piacimento
+In questa cartella è presente il core dell'engine. tralasciando la libreria Tone.js e l'helpre `Sound.js`, gli altri sono liberamente estendibili. Potrete modificare a piacimento:
+
 - Il comportamento dell'Engine (`ifEngine.js`)
-- Il parser ('Parser.ja')
+- Il parser (`Parser.ja')
 - Il dizionario di verbi e comandi, oltre che defaultMessages (`Thesaurus.js`)
 - Gli eventi che hanno a che fare con lo schermo (`CRT.js`)
-- La traduzione (`it-it.i18n.js`)
+- Le stringhe di testo eventualmente traducibili (`it-it.i18n.js`)
 
-
+Iniziamo a [spippolare](A02-‐-Creiamo-la-nostra-avventura)!
 
 
