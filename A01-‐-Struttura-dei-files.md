@@ -50,4 +50,13 @@ Il file index.html dovrà essere così modificato:
 <script src="IFEngine/js/IFEngine.js"></script>
 ...
 ```
+## Il file Adventura.ja
 
+Il file contiiene una classe, `Adventure` che **estende** il mio Engine. Si tratta della classe richiamata dal file `index.html` per far partire l'avventura:
+```javascript
+<script>
+new Adventure().start();
+</script>
+```
+
+Il mio consiglio è 
