@@ -66,8 +66,8 @@ Il mio consiglio è di mantenere gli "ambiti" separati. Il file `MIOGIOCO.js` (o
 file `MIOGIOCOEngine.js`:
 
 ```javascript
-class MIoGIOCOENGINE extends IFEngine {
-...
+class MIOGIOCOEngine extends IFEngine {
+   ...
 }
 ```
 
@@ -75,6 +75,6 @@ file `MIOGIOCO.js`:
 
 ```javascript
 class MIOGIOCO extends MIOGIOCOEngine {
-...
+   ...
 }
 ```
