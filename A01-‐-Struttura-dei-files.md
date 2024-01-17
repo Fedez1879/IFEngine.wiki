@@ -78,3 +78,9 @@ class MIOGIOCO extends MIOGIOCOEngine {
    ...
 }
 ```
+
+Di conseguenza nel file `index.html` dopo gli script che caricano l'IFEngine, metteremo:
+```javascript
+<script src="MIOGIOCOEngine.js"></script>
+<script src="MIOGIOCO.js"></script>
+```
