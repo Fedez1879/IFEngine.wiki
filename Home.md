@@ -5,4 +5,4 @@ L'engine è scritto in javascript, quindi la conoscenza di tale linguaggio di pr
 
 Un'altro fattore da tenere ben presente è che i pattern di riconoscimento delle varie "cose" sfruttano le Regular Expression di javascript, pertanto almeno un'infarinatura sarebbe il caso di averla.
 
-Se vuoi sapere come definirle per non far crashare l'engine clicca [qui](Espressioni-regolari-nel-gioco)
+Se vuoi sapere come definirle per non far crashare l'engine clicca [qui](B01-‐-Espressioni-regolari-nel-giocoo)
