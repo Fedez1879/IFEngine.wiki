@@ -81,6 +81,12 @@ class MIOGIOCO extends MIOGIOCOEngine {
 
 Di conseguenza nel file `index.html` dopo gli script che caricano l'IFEngine, metteremo:
 ```javascript
+...
 <script src="MIOGIOCOEngine.js"></script>
 <script src="MIOGIOCO.js"></script>
+...
 ```
+> [!NOTE]
+> L'ordine dei file che vengono caricati *è importante! 
+> Il file contenente i dati (`MIOGIOCO.js`) deve essere sempre l'ultimo ad essere caricato.
+
