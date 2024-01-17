@@ -22,11 +22,11 @@ Se avete un editor di codice potete aprirci la cartella `MIOGIOCO` e sarete enor
 
 ## il file index.html
 
-Questo files dovrebbe rimanere così com'è, a parte l'elenco degli '<script>` che possono variare di gioco in gioco.
+Questo files dovrebbe rimanere così com'è, a parte l'elenco degli `<script>` che possono variare di gioco in gioco.
 
 Soffermiamoci proprio sulla sezione degli `<script>`.
 
-Se avete seguito il mio consiglio, la prima coosa che dovrete fare è modificare l'attributo `src` di ognuno di loro in modo da far caricare correttamente l'engine. 
+La prima coosa che dovrete fare è modificare l'attributo `src` per ogni file che puntava a **`../IFengine/[...]`** in modo da far caricare correttamente l'engine. 
 
 Quindi se abbiamo una struttura del genere:
 ```
