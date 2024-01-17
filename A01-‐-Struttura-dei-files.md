@@ -7,8 +7,6 @@ Nella cartella root del progetto github c'è una cartella `tpl` con 2 files:
 
 `index.html` è il file principale, è quello che carica tutto e avvia il nostro gioco.
 
-Se fate doppio click su quel file, inizierà una nuova avventura impossibile.
-
 Fate una copia dove volete di questi due files, che saranno il punto di partenza della vostra avventura.
 
 Il mio consiglio è: 
@@ -19,5 +17,6 @@ Il mio consiglio è:
 - iniziare ad editare robe.
 
 Se avete un editor di codice potete aprirci la cartella `MIOGIOCO` e sarete enormemente facilitati, altrimenti potete sempre editare i files uno alla volta (per carità!) con un qualsiasi editor di testo.
+
 
 
