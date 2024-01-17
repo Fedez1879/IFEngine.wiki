@@ -18,6 +18,6 @@ Il mio consiglio è:
 - copiare nella cartella `MIOCIOCO` i 2 files che stanno dentro `/tpl`;
 - iniziare ad editare robe.
 
-Se avete un editor di codice potete aprirci la cartella MIOGIOCO e sarete enormemente facilitati, altrimenti potete sempre editare i files uno alla volta (per caritò!) con un qualsiasi editor di testo.
+Se avete un editor di codice potete aprirci la cartella `MIOGIOCO` e sarete enormemente facilitati, altrimenti potete sempre editare i files uno alla volta (per carità!) con un qualsiasi editor di testo.
 
 
