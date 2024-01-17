@@ -29,9 +29,9 @@ Soffermiamoci proprio sulla sezione degli `<script>`.
 Se avete seguito il mio consiglio, la prima coosa che dovrete fare è modificare l'attributo `src` di ognuno di loro in modo da far caricare correttamente l'engine. 
 
 Quindi se abbiamo una struttura del genere:
-`
+```
 MIOGIOCO/
 ---IFEngine
 ---index.html
 ---Adventure.js
-`
+```
