@@ -34,7 +34,20 @@ MIOGIOCO
 ├── IFEngine
 │   ├── js
 │   ├── css
-│   ...
+│   ├── licenza.txt
 ├── index.html
 ├── Adventure.js
 ```
+Il file index.html dovrà essere così modificato:
+```javascript
+...
+<script src="IFEngine/js/it-it.i18n.js"></script>
+<script src="IFEngine/js/Tone.js"></script>
+<script src="IFEngine/js/Sound.js"></script>
+<script src="IFEngine/js/CRT.js"></script>
+<script src="IFEngine/js/Parser.js"></script>
+<script src="IFEngine/js/Thesaurus.js"></script>
+<script src="IFEngine/js/IFEngine.js"></script>
+...
+```
+
