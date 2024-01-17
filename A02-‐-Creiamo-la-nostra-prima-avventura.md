@@ -8,3 +8,51 @@ Fatto ciò ci copiamo dentro
 - il file `tpl/index.html`
 - il file `tpl/Adventure.js` rinominandolo `AwesomeAdventure.js`
 
+In più criamo nella cartella 2 files: `AwesomeThesaurus.js` e `AwesomeEngine.js` così fatti:
+
+```javascript
+class AwesomeThesaurus extends Thesaurus{	
+}
+```
+
+```javascript
+class AwesomeEngine extends IFEngine{
+
+	constructor(){
+		super();
+		this.Thesaurus = new AwesomeThesaurus(this)
+	}
+
+}
+```
+
+
+
+Successivamente dovrete modificare l'attributo `src` in modo da far caricare correttamente l'engine e l'avventura, ricordandovi di aggiungere **prima** i due nuovi files: 
+
+Quindi avremo una struttura del genere:
+```
+MIOGIOCO
+├── IFEngine
+│   ├── js
+│   ├── css
+│   └── licenza.txt
+├── AwesomeAdventure.js
+├── AwesomeEngine.js
+├── AwesomeThesaurus.js
+└── index.html
+```
+Il file index.html dovrà essere così modificato:
+```javascript
+...
+<script src="IFEngine/js/it-it.i18n.js"></script>
+<script src="IFEngine/js/Tone.js"></script>
+<script src="IFEngine/js/Sound.js"></script>
+<script src="IFEngine/js/CRT.js"></script>
+<script src="IFEngine/js/Parser.js"></script>
+<script src="IFEngine/js/Thesaurus.js"></script>
+<script src="IFEngine/js/IFEngine.js"></script>
+<script src="AwesomeThesaurus.js"></script>
+<script src="AwesomeEngine.js"></script>
+<script src="AwesomeAdventure.js"></script>
+...
