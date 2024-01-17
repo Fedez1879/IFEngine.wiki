@@ -87,6 +87,5 @@ Di conseguenza nel file `index.html` dopo gli script che caricano l'IFEngine, me
 ...
 ```
 > [!NOTE]
-> L'ordine dei file che vengono caricati *è importante! 
-> Il file contenente i dati (`MIOGIOCO.js`) deve essere sempre l'ultimo ad essere caricato.
+> L'ordine dei file che vengono caricati *è importante!* Il file contenente i dati (`MIOGIOCO.js`) deve essere sempre l'ultimo ad essere caricato. In generale i riferimenti ad altre classi devono essere caricati prima di essere "chiamati".
 
