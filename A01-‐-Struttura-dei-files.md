@@ -64,13 +64,16 @@ La classe ha un attributo, `adventureData` che è un JSON, il quale conterrà tu
 Il mio consiglio è di mantenere gli "ambiti" separati. Il file `MIOGIOCO.js` (o come lo vorrete chiamare), dovrebbe contenere *solamente* l'attributo `adventureData`. Override di funzioni o nuove funzioni dovrebbero stare in un altro file (verosimilmente chiamato MIOGIOCOEngine.js) che estende l'engine primcipale (IFEngine) e a sua volta viene esteso da MIOGIOCO.js
 
 file `MIOGIOCOEngine.js`:
-```javascript```
+
+```javascript
 class MIoGIOCOENGINE extends IFEngine {
 ...
 }
 ```
+
 file `MIOGIOCO.js`:
-```javascript```
+
+```javascript
 class MIOGIOCO extends MIOGIOCOEngine {
 ...
 }
